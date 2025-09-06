@@ -1,0 +1,5 @@
+/.env
+/.venv
+/Amadeus_API_References.pdf
+/amadeus_token.json
+/__pycache__
