@@ -27,12 +27,9 @@ class DataManager:
     
     # Update a specific row in the Google Sheet
     def update_row(self, row_id, data):
-        update_data = {
-            "price": data
-        }
         response = requests.put(
             url=f"{SHEETY_ENDPOINT}/{row_id}",
-            json=update_data,
+            json=data,
             headers=self.headers
         )
         response.raise_for_status()
